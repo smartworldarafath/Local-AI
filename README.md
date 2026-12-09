@@ -40,20 +40,17 @@
 <a href="https://github.com/smartworldarafath/Local-AI/pulls" title="Pull Requests Welcome"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/dark/badge-prs.svg"><img src="assets/readme/light/badge-prs.svg" alt="PRs welcome" height="28"></picture></a>
 </p>
 
-</div>
-
-
-
----
-
-<div align="center">
-
-
 <p align="center">
   <a href="https://github.com/smartworldarafath/Local-AI/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Local-AI/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
   <a href="https://hits.sh/github.com/smartworldarafath/Local-AI/"><img src="https://hits.sh/github.com/smartworldarafath/Local-AI.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
   <a href="https://github.com/smartworldarafath/Local-AI/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Local-AI?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
 </p>
+
+</div>
+
+---
+
+<div align="center">
 
 ## 📸 A quick look
 
